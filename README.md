@@ -6,13 +6,12 @@
 
 # OpenWiFi Firmware Management Service (OWFMS)
 
-## Overview
-The OpenWiFi Firmware Management Service (OWFMS / `ucentralfms`) is a core microservice within the Telecom Infra Project (TIP) OpenWiFi CloudSDK (OWSDK) ecosystem.
+The OpenWiFi Firmware Management Service (OWFMS / ucentralfms) is the firmware-management service used by Mango Cloud, Router Architects’ open-source OpenLAN/OpenWiFi platform for managed Wi-Fi and connectivity operations. It is based on the Telecom Infra Project (TIP) OpenWiFi CloudSDK architecture.
 
 OWFMS facilitates the task of tracking, validating, and upgrading proper firmware releases for all uCentral-compatible APs and switches deployed in your OpenWiFi solution. You may either [build it from source](#building) or deploy the [Docker version](#docker).
 
-## Role in Mango Cloud
-This service is part of [Mango Cloud](https://www.mangowifi.cloud/), Router Architects’ open-source platform for managed Wi-Fi and connectivity operations.
+## OWFMS in Mango Cloud
+This service is part of [Mango Cloud](https://www.mangowifi.cloud/), Router Architects’ open-source platform for managed Wi-Fi and connectivity operations, purpose built for ISPs, MSPs, Edge AI and IoT service provider.
 
 Within Mango Cloud, **OWFMS** serves as the **Central Firmware Repository & Upgrade Engine**.
 
@@ -22,7 +21,7 @@ Key integrations include:
 * **Intra-Microservice Auth**: Uses access tokens issued by the Security Service (`owsec`) to secure firmware validation APIs.
 
 ### Resources
-* [Mango Cloud Website](https://www.mangowifi.cloud/)
+* [Mango Cloud — OpenLAN/OpenWiFi Cloud Platform](https://www.mangowifi.cloud/)
 * [Mango Cloud Deployment Guide](https://github.com/routerarchitects/mango-cloud-deployment)
 * [Router Architects GitHub Organization](https://github.com/routerarchitects)
 
